@@ -36,7 +36,7 @@ FROM debian:bookworm-slim AS warp-env
 
 RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates curl
 
-ARG WARP_VERSION="2026.8.2115.0"
+ARG WARP_VERSION="2026.9.3927.0"
 ARG TARGETARCH
 RUN \
   repo=https://pkg.cloudflareclient.com && \
